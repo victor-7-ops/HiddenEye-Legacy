@@ -1,3 +1,5 @@
+> **Fork note:** This is a fork of [DarkSecDevelopers/HiddenEye](https://github.com/DarkSecDevelopers/HiddenEye) (the legacy version, superseded by HiddenEyeReborn), kept by Victor (victor-7-ops) for reference as a security/phishing-tool study.
+
 # DUE TO BAD CODE AND HUGE AMOUNT OF ISSUES THIS VERSION OF HIDDEN EYE IS NOT GOING TO BE MAINTAINED ANYMORE! NEW VERSION OF HIDDENEYE IS GOING TO BE HERE: 
 # https://github.com/Open-Security-Group-OSG/HiddenEyeReborn
 
